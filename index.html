@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>WELCOME MY LOVE 💖</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect"
+    href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Pacifico&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="floating-hearts"></div>
+
+<div class="app">
+
+    <!-- HEADER -->
+
+    <div class="header">
+
+        <h1>MY LOVE💖</h1>
+
+        <p>Your private romantic world</p>
+
+    </div>
+
+    <!-- CONTENT -->
+
+    <div class="content">
+
+        <!-- LOGIN -->
+
+        <div id="loginBox"
+        class="glass-card fade-in">
+
+            <h2> 💘</h2>
+
+            <input type="text"
+            id="username"
+            placeholder="Enter Username">
+
+            <input type="password"
+            id="password"
+            placeholder="Enter Password">
+
+            <button onclick="login()">
+
+                Unlock Anniversary Vault
+
+            </button>
+
+            <p id="status"></p>
+
+        </div>
+
+        <!-- DASHBOARD -->
+
+        <div id="dashboard"
+        style="display:none;">
+
+            <!-- TOP -->
+
+            <div class="top-section
+            glass-card fade-in">
+
+                <h2 id="welcome"></h2>
+
+                <p class="quote">
+
+                    "Every love story is beautiful,
+                    but ours is my favorite.I can't compare us to anyone else"
+
+                </p>
+
+            </div>
+
+            <!-- SLIDESHOW -->
+
+            <div class="slideshow-container
+            glass-card fade-in">
+
+                <div class="slideshow">
+
+                    <img src="image1.jpeg"
+                    class="slide active">
+
+                    <img src="image2.jpeg"
+                    class="slide">
+
+                    <img src="image3.jpeg"
+                    class="slide">
+
+                    <img src="image4.jpeg"
+                    class="slide">
+
+                    <img src="image5.jpeg"
+                    class="slide">
+
+                    <img src="image6.jpeg"
+                    class="slide">
+
+                    <img src="image7.jpeg"
+                    class="slide">
+
+                    <img src="image8.jpeg"
+                    class="slide">
+
+                    <img src="image9.jpeg"
+                    class="slide">
+
+                    <img src="image10.jpeg"
+                    class="slide">
+
+                    <img src="image11.jpeg"
+                    class=" ">
+                    
+                    <img src="image12.jpeg"
+                    class="slide">
+  
+                    <img src="image13.jpeg"
+                    class="slide">
+
+
+                </div>
+
+                <div class="slide-controls">
+
+                    <button onclick="prevSlide()">
+                        ⏮️ Previous
+                    </button>
+
+                    <button onclick="nextSlide()">
+                        Next ⏭️
+                    </button>
+
+                </div>
+
+                <p id="caption">
+
+                My favorite memories of us together 💕
+
+                </p>
+
+            </div>
+
+            <!-- FEATURES -->
+
+            <div class="features-grid">
+
+                <!-- LOVE NOTES -->
+
+                <div class="glass-card fade-in">
+
+                    <h3>💌 Love Notes</h3>
+
+                    <textarea id="message"
+                    placeholder="Write your sweet message here..."></textarea>
+
+                    <div class="button-group">
+
+                        <button onclick="saveMessage()">
+
+                            💾 Save
+
+                        </button>
+
+                        <button onclick="loadMessage()">
+
+                            📂 Load
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- SURPRISE -->
+
+                <div class="glass-card fade-in">
+
+                    <h3>💖 Surprise Message</h3>
+
+                    <p id="loveMessage">
+
+                        Click below for a romantic surprise ✨
+
+                    </p>
+
+                    <button onclick="showLove()">
+
+                       SECRET MESSAGE
+
+                    </button>
+
+                </div>
+
+                <!-- TIMER -->
+
+                <div class="glass-card fade-in">
+
+                    <h3>⏳ Relationship Timer</h3>
+
+                    <p id="timer"></p>
+
+                </div>
+
+                <!-- LOVE METER -->
+
+                <div class="glass-card fade-in">
+
+                    <h3>🎯 Love Meter</h3>
+
+                    <div class="love-meter">
+
+                        <div id="loveFill"></div>
+
+                    </div>
+
+                    <p id="lovePercent">
+
+                        0% Love Loaded
+
+                    </p>
+
+                    <button onclick="increaseLove()">
+
+                        Boost Love 🚀
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- NAVBAR -->
+
+    <div class="navbar glass-card">
+
+        <button onclick="openVideo()">
+
+            🎥 Video
+
+        </button>
+
+        <button onclick="openGallery()">
+
+            🖼️ Gallery
+
+        </button>
+
+        <button onclick="toggleMusic()">
+
+            🎵 Music
+
+        </button>
+
+        <button onclick="toggleTheme()">
+
+            🌙 Theme
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- MUSIC -->
+
+<audio id="bgMusic" loop>
+
+    <source src="love.mp3"
+    type="audio/mpeg">
+
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
